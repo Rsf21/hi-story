@@ -1,0 +1,27 @@
+name: hi=story
+
+on:
+  push:
+    branches:
+      - praktik ci
+    pull-request:
+      branches:
+        - main
+
+jobs:
+  build:
+    name: Build JavaScript
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Setup node.js
+        uses: actions/setup-node@v4
+
+      - name: install depndencies
+        run: npm ci
+
+      - name: build application
+      - name: npm run build
