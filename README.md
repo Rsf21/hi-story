@@ -2,7 +2,7 @@
 
 **Hi-Story** is a free web-based platform where users can discover, read, and share stories.
 
-🌐 **Live Website:** [https://www.hi-story.my.id/](https://www.hi-story.my.id/)
+**Live Website:** [https://www.hi-story.my.id/](https://www.hi-story.my.id/)
 
 ## Features
 
